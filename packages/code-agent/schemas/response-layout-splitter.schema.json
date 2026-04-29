@@ -1,0 +1,27 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/response-layout-splitter.schema.json",
+    "title": "response-layout-splitter",
+    "description": "响应布局分割器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "response-layout-splitter"
+        },
+        "layout": {
+            "description": "layout配置",
+            "type": "object",
+            "default": {}
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

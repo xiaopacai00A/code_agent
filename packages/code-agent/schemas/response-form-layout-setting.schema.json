@@ -1,0 +1,26 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/grid-field-editor.schema.json",
+    "title": "response-form-layout-setting",
+    "description": "响应表单布局设置",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "response-form-layout-setting"
+        },
+        "initialState": {
+            "description": "initialState配置",
+            "type": "object"
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

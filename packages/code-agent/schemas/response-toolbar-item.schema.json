@@ -1,0 +1,79 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/response-toolbar-item.schema.json",
+    "title": "response-toolbar-item",
+    "description": "响应工具栏项组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "response-toolbar-item"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "default": "btn-secondary",
+                    "description": "CSS类名"
+                }
+            }
+        },
+        "alignment": {
+            "description": "对齐",
+            "type": "string",
+            "default": "right"
+        },
+        "text": {
+            "description": "文本",
+            "type": "string",
+            "default": "按钮"
+        },
+        "icon": {
+            "description": "图标",
+            "type": "string",
+            "default": ""
+        },
+        "disabled": {
+            "description": "禁用",
+            "type": "boolean",
+            "default": false
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "onClick": {
+            "description": "点击事件",
+            "type": "string",
+            "default": ""
+        },
+        "tipsEnable": {
+            "description": "tipsEnable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "tipsText": {
+            "description": "tipsText配置",
+            "type": "string",
+            "default": ""
+        },
+        "dropdownClass": {
+            "description": "处于下拉菜单时的样式",
+            "type": "string",
+            "default": ""
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "text"
+    ]
+}

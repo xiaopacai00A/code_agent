@@ -1,0 +1,85 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/query-solution.schema.json",
+    "title": "query-solution",
+    "description": "查询方案组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "query-solution"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "formId": {
+            "description": "Query Solution的唯一标识符",
+            "type": "string",
+            "default": true
+        },
+        "isControlInline": {
+            "description": "isControlInline配置",
+            "type": "boolean",
+            "default": true
+        },
+        "expanded": {
+            "description": "expanded配置",
+            "type": "boolean",
+            "default": true
+        },
+        "fields": {
+            "description": "fields配置",
+            "type": "array",
+            "default": []
+        },
+        "presetFields": {
+            "description": "presetFields配置",
+            "type": "array"
+        },
+        "defaultValues": {
+            "description": "defaultValues配置",
+            "type": "array"
+        },
+        "solutions": {
+            "description": "solutions配置",
+            "type": "array"
+        },
+        "presetQuerySolutionName": {
+            "description": "presetQuerySolutionName配置",
+            "type": "string",
+            "default": "默认筛选方案"
+        },
+        "filterText": {
+            "description": "filterText配置",
+            "type": "string",
+            "default": "筛选"
+        },
+        "initQuery": {
+            "description": "initQuery配置",
+            "type": "boolean",
+            "default": false
+        },
+        "changeQuery": {
+            "description": "changeQuery配置",
+            "type": "boolean",
+            "default": false
+        }
+    }
+}

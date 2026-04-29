@@ -1,0 +1,32 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/menu-lookup.schema.json",
+    "title": "menu-lookup",
+    "description": "菜单查找组件",
+    "type": "object",
+    "properties": {
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "menu-lookup"
+        },
+        "targetType": {
+            "description": "targetType配置",
+            "type": "string",
+            "enum": [
+                "menu",
+                "app"
+            ],
+            "default": "menu"
+        },
+        "fetchNodeApi": {
+            "description": "fetchNodeApi配置",
+            "type": "function"
+        }
+    },
+    "required": [
+        "type",
+        "fetchNodeApi"
+    ],
+    "ignore": []
+}

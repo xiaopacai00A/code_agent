@@ -1,0 +1,27 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/events-editor.schema.json",
+    "title": "events-editor",
+    "description": "事件编辑器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "events",
+            "default": "events-editor"
+        },
+        "initialData": {
+            "description": "initialData配置",
+            "type": "object",
+            "default": {}
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

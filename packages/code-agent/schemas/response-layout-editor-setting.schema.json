@@ -1,0 +1,41 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/response-layout-editor-setting.schema.json",
+    "title": "response-layout-editor-setting",
+    "description": "响应布局编辑器设置",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "response-layout-editor-setting"
+        },
+        "initialState": {
+            "description": "initialState配置",
+            "type": "object",
+            "default": {}
+        },
+        "height": {
+            "description": "高度",
+            "type": "number",
+            "default": 0
+        },
+        "width": {
+            "description": "宽度",
+            "type": "number",
+            "default": 0
+        },
+        "beforeOpen": {
+            "description": "打开前回调函数",
+            "type": "function"
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

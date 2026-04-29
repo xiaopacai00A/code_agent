@@ -1,0 +1,53 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/external-container.schema.json",
+    "title": "external-container",
+    "description": "外部容器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "external-container"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "default": "",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "url": {
+            "description": "url配置",
+            "type": "string"
+        },
+        "externalComponent": {
+            "description": "externalComponent配置",
+            "type": "ojbect",
+            "default": {}
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "externalComponent"
+    ]
+}

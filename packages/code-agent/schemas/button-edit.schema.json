@@ -1,0 +1,220 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/button-edit.schema.json",
+    "title": "button-edit",
+    "description": "按钮编辑组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "button-edit"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "disable": {
+            "type": "string",
+            "default": false,
+            "description": "是否禁用组件"
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": true
+        },
+        "enableLinkLabel": {
+            "description": "是否启用链接标签",
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "description": "标签",
+            "type": "string",
+            "default": ""
+        },
+        "lableWidth": {
+            "description": "标签宽度",
+            "type": "number"
+        },
+        "placeholder": {
+            "description": "占位符文本",
+            "type": "string",
+            "default": ""
+        },
+        "forcePlaceholder": {
+            "description": "是否强制显示占位符",
+            "type": "boolean",
+            "default": false
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "require": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        },
+        "tabindex": {
+            "description": "Tab键索引",
+            "type": "number",
+            "default": -1
+        },
+        "textAlign": {
+            "description": "文本对齐方式",
+            "type": "string",
+            "enum": [
+                "left",
+                "middle",
+                "right"
+            ],
+            "default": "left"
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "onBlur": {
+            "description": "失焦事件",
+            "type": "string",
+            "default": ""
+        },
+        "onClickLinkLabel": {
+            "description": "点击链接标签事件",
+            "type": "sting",
+            "default": ""
+        },
+        "autoComplete": {
+            "description": "是否自动完成",
+            "type": "boolean",
+            "default": false
+        },
+        "buttonContent": {
+            "description": "按钮内容",
+            "type": "string",
+            "default": ""
+        },
+        "enableClear": {
+            "description": "是否启用清除功能",
+            "type": "boolean",
+            "default": true
+        },
+        "inputType": {
+            "description": "输入类型",
+            "type": "string",
+            "enum": [
+                "text",
+                "tag"
+            ],
+            "default": "text"
+        },
+        "multiSelect": {
+            "description": "是否多选",
+            "type": "boolean",
+            "default": false
+        },
+        "popup": {
+            "description": "弹出框配置",
+            "type": "object",
+            "properties": {
+                "footerButtons": {
+                    "type": "array",
+                    "default": [],
+                    "description": "底部按钮"
+                },
+                "height": {
+                    "type": "number",
+                    "default": 600,
+                    "description": "高度"
+                },
+                "dataMapping": {
+                    "type": "object",
+                    "description": "数据映射"
+                },
+                "contents": {
+                    "type": "array",
+                    "default": [],
+                    "description": "子组件内容"
+                },
+                "showMaxButton": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示最大化按钮"
+                },
+                "showCloseButton": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示关闭按钮"
+                },
+                "showFooter": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示底部"
+                },
+                "title": {
+                    "type": "string",
+                    "default": "",
+                    "description": "标题"
+                },
+                "width": {
+                    "type": "number",
+                    "default": 800,
+                    "description": "宽度"
+                }
+            }
+        },
+        "popupClass": {
+            "description": "弹出框CSS类名",
+            "type": "sting",
+            "default": ""
+        },
+        "separator": {
+            "type": "string",
+            "default": ",",
+            "description": "分隔符"
+        },
+        "showButtonWhenDisabled": {
+            "description": "禁用时是否显示按钮",
+            "type": "boolean",
+            "default": false
+        },
+        "wrapText": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否自动换行"
+        },
+        "onClear": {
+            "description": "清除事件",
+            "type": "string",
+            "default": ""
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

@@ -1,0 +1,144 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/data-grid-column.schema.json",
+    "title": "tree-grid-column",
+    "description": "树形网格列组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "tree-grid-column"
+        },
+        "allowGrouping": {
+            "description": "allowGrouping配置",
+            "type": "boolean",
+            "default": true
+        },
+        "colspan": {
+            "description": "colspan配置",
+            "type": "number"
+        },
+        "dataType": {
+            "type": "string",
+            "description": "dataType配置"
+        },
+        "editor": {
+            "description": "editor配置",
+            "type": "obejct"
+        },
+        "field": {
+            "description": "field配置",
+            "type": "string"
+        },
+        "filterable": {
+            "description": "filterable配置",
+            "type": "boolean",
+            "default": true
+        },
+        "fixed": {
+            "description": "fixed配置",
+            "type": "string",
+            "enum": [
+                "left",
+                "right"
+            ]
+        },
+        "align": {
+            "description": "align配置",
+            "type": "enum",
+            "default": "left",
+            "enum": [
+                "left",
+                "center",
+                "right"
+            ]
+        },
+        "halign": {
+            "description": "halign配置",
+            "type": "enum",
+            "default": "left",
+            "enum": [
+                "left",
+                "center",
+                "right"
+            ]
+        },
+        "title": {
+            "description": "标题",
+            "type": "string"
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": true
+        },
+        "resizable": {
+            "description": "resizable配置",
+            "type": "boolean",
+            "default": true
+        },
+        "rowspan": {
+            "description": "rowspan配置",
+            "type": "number"
+        },
+        "showTips": {
+            "description": "是否显示Tips",
+            "type": "boolean",
+            "default": true
+        },
+        "sort": {
+            "description": "sort配置",
+            "type": "string",
+            "enum": [
+                "asc",
+                "desc",
+                "none"
+            ]
+        },
+        "sortable": {
+            "description": "sortable配置",
+            "type": "boolean",
+            "default": true
+        },
+        "sortOrder": {
+            "description": "sortOrder配置",
+            "type": "number"
+        },
+        "tipMode": {
+            "description": "tipMode配置",
+            "type": "string",
+            "enum": [
+                "allways",
+                "auto"
+            ]
+        },
+        "valign": {
+            "description": "valign配置",
+            "type": "enum",
+            "default": "middle",
+            "enum": [
+                "top",
+                "middle",
+                "bottom"
+            ]
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "width": {
+            "description": "宽度",
+            "type": "number"
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

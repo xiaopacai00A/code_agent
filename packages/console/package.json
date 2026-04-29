@@ -1,0 +1,16 @@
+{
+  "name": "console",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+  },
+  "engines": {
+      "node": ">=18",
+      "pnpm": ">=9"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+      
+  }
+}

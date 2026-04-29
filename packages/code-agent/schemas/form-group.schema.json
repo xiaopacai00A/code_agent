@@ -1,0 +1,72 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/form-group.schema.json",
+    "title": "form-group",
+    "description": "表单组组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "form-group"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "enableLinkLabel": {
+            "description": "是否启用链接标签",
+            "type": "boolean",
+            "default": false
+        },
+        "editor": {
+            "description": "editor配置",
+            "type": "obejct",
+            "default": null
+        },
+        "label": {
+            "description": "标签",
+            "type": "string",
+            "default": ""
+        },
+        "lableWidth": {
+            "description": "标签宽度",
+            "type": "number"
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "errors": {
+            "description": "errors配置",
+            "type": "object",
+            "default": null
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "editor"
+    ]
+}

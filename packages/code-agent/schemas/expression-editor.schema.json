@@ -1,0 +1,107 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/expression-editor.schema.json",
+    "title": "expression-editor",
+    "description": "表达式编辑器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "expression-editor"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "beforeOpen": {
+            "type": "object",
+            "default": null,
+            "description": "打开前回调函数"
+        },
+        "modelValue": {
+            "description": "modelValue配置",
+            "type": "string",
+            "default": ""
+        },
+        "variables": {
+            "description": "变量列表",
+            "type": "array",
+            "default": []
+        },
+        "entities": {
+            "description": "entities配置",
+            "type": "array",
+            "default": []
+        },
+        "onSubmitModal": {
+            "description": "SubmitModal事件",
+            "type": "function",
+            "default": null
+        },
+        "onExpressionChanged": {
+            "description": "ExpressionChanged事件",
+            "type": "function",
+            "default": null
+        },
+        "esprimaPath": {
+            "description": "esprimaPath配置",
+            "type": "string",
+            "default": "assets/esprima-config.json"
+        },
+        "singleExpand": {
+            "description": "singleExpand配置",
+            "type": "boolean",
+            "default": true
+        },
+        "showMessage": {
+            "description": "是否显示Message",
+            "type": "boolean",
+            "default": false
+        },
+        "dialogTitle": {
+            "description": "dialogTitle配置",
+            "type": "string",
+            "default": "表达式编辑器"
+        },
+        "dialogWidth": {
+            "description": "dialogWidth配置",
+            "type": "string",
+            "default": 975
+        },
+        "dialogHeight": {
+            "description": "dialogHeight配置",
+            "type": "string",
+            "default": 600
+        },
+        "beforeSubmit": {
+            "description": "beforeSubmit配置",
+            "type": "function",
+            "default": null
+        },
+        "showMessageType": {
+            "description": "是否显示MessageType",
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

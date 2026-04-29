@@ -1,0 +1,96 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/switch.schema.json",
+    "title": "switch",
+    "description": "开关组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "开关组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "开关组件的类型标识",
+            "type": "string",
+            "default": "switch"
+        },
+        "appearance": {
+            "description": "开关组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "开关组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "disabled": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否禁用开关组件"
+        },
+        "onBackground": {
+            "description": "开启状态的背景色",
+            "type": "string",
+            "default": ""
+        },
+        "offBackground": {
+            "description": "关闭状态的背景色",
+            "type": "string",
+            "default": ""
+        },
+        "onColor": {
+            "description": "开启状态的颜色",
+            "type": "string",
+            "default": ""
+        },
+        "offColor": {
+            "description": "关闭状态的颜色",
+            "type": "string",
+            "default": ""
+        },
+        "onLabel": {
+            "description": "开启状态的标签文本",
+            "type": "string",
+            "default": ""
+        },
+        "offLabel": {
+            "description": "关闭状态的标签文本",
+            "type": "string",
+            "default": ""
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "size": {
+            "description": "开关组件的尺寸大小",
+            "type": "enum",
+            "default": "medium"
+        },
+        "required": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "required": [
+        "type"
+    ],
+    "ignore": [
+        "id",
+        "appearance",
+        "binding"
+    ]
+}

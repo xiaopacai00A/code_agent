@@ -1,0 +1,140 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/number-spinner.schema.json",
+    "title": "number-spinner",
+    "description": "数字微调器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "number-spinner"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": true
+        },
+        "placeholder": {
+            "description": "占位符文本",
+            "type": "string",
+            "default": "请输入数字"
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "disabled": {
+            "description": "是否禁用组件",
+            "type": "boolean",
+            "default": false
+        },
+        "required": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        },
+        "precision": {
+            "description": "precision配置",
+            "type": "number",
+            "default": 0
+        },
+        "min": {
+            "description": "min配置",
+            "type": "number"
+        },
+        "step": {
+            "description": "step配置",
+            "type": "number",
+            "default": 1
+        },
+        "tabindex": {
+            "description": "Tab键索引",
+            "type": "number",
+            "default": -1
+        },
+        "textAlign": {
+            "description": "文本对齐方式",
+            "type": "string",
+            "enum": [
+                "left",
+                "middle",
+                "right"
+            ],
+            "default": "left"
+        },
+        "nullable": {
+            "description": "nullable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "max": {
+            "description": "max配置",
+            "type": "number"
+        },
+        "onBlur": {
+            "description": "失焦事件",
+            "type": "string",
+            "default": ""
+        },
+        "onClickLinkLabel": {
+            "description": "点击链接标签事件",
+            "type": "sting",
+            "default": ""
+        },
+        "showZero": {
+            "description": "是否显示Zero",
+            "type": "boolean",
+            "default": true
+        },
+        "useThousands": {
+            "description": "useThousands配置",
+            "type": "boolean",
+            "default": true
+        },
+        "keyboard": {
+            "description": "keyboard配置",
+            "type": "boolean",
+            "default": true
+        },
+        "bigNumber": {
+            "description": "bigNumber配置",
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "required": [
+        "type"
+    ],
+    "ignore": [
+        "id",
+        "appearance",
+        "binding",
+        "visible"
+    ]
+}

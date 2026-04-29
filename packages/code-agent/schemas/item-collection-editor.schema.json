@@ -1,0 +1,98 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/radio-group.schema.json",
+    "title": "item-collection-editor",
+    "description": "项目集合编辑器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "item-collection-editor"
+        },
+        "requiredFields": {
+            "description": "requiredFields配置",
+            "type": "array",
+            "default": []
+        },
+        "uniqueFields": {
+            "description": "uniqueFields配置",
+            "type": "array",
+            "default": []
+        },
+        "dynamicMappingKeys": {
+            "type": "boolean",
+            "default": false,
+            "description": "dynamicMappingKeys配置"
+        },
+        "columns": {
+            "description": "columns配置",
+            "type": "array",
+            "default": []
+        },
+        "modalTitle": {
+            "description": "modalTitle配置",
+            "type": "string",
+            "default": ""
+        },
+        "canEmpty": {
+            "description": "canEmpty配置",
+            "type": "boolean",
+            "default": true
+        },
+        "valueField": {
+            "description": "valueField配置",
+            "type": "string",
+            "default": "value"
+        },
+        "nameField": {
+            "description": "nameField配置",
+            "type": "string",
+            "default": "name"
+        },
+        "idField": {
+            "description": "idField配置",
+            "type": "string",
+            "default": "value"
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "modelValue": {
+            "description": "modelValue配置",
+            "type": "string",
+            "default": ""
+        },
+        "beforeSubmit": {
+            "description": "beforeSubmit配置",
+            "type": "object",
+            "default": null
+        },
+        "title": {
+            "description": "标题",
+            "type": "string",
+            "default": "项编辑器"
+        },
+        "modalWidth": {
+            "description": "modalWidth配置",
+            "type": "number",
+            "default": 900
+        },
+        "modalHeight": {
+            "description": "modalHeight配置",
+            "type": "number",
+            "default": 600
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ],
+    "ignore": []
+}

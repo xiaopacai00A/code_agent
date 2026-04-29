@@ -1,0 +1,57 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/code-editor.schema.json",
+    "title": "code-editor",
+    "description": "代码编辑器组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "code-editor"
+        },
+        "language": {
+            "description": "language配置",
+            "type": "string",
+            "default": "json"
+        },
+        "theme": {
+            "description": "theme配置",
+            "type": "string",
+            "default": "vs-dark"
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "monacoEditorOptions": {
+            "description": "monacoEditorOptions配置",
+            "type": "object",
+            "default": {}
+        },
+        "configPath": {
+            "description": "configPath配置",
+            "type": "string",
+            "default": "assets/monaco-editor.config.json"
+        },
+        "modalTitle": {
+            "description": "modalTitle配置",
+            "type": "string",
+            "default": ""
+        },
+        "onSubmitModal": {
+            "description": "SubmitModal事件",
+            "type": "function",
+            "default": null
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

@@ -1,0 +1,93 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/splitter-pane.schema.json",
+    "title": "splitter-pane",
+    "description": "分割面板组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "splitter-pane"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "size": {
+            "description": "尺寸大小",
+            "type": "object",
+            "properties": {
+                "width": {
+                    "type": "number",
+                    "description": "宽度"
+                },
+                "height": {
+                    "type": "strnumbering",
+                    "description": "高度"
+                }
+            },
+            "default": {}
+        },
+        "collapsable": {
+            "description": "collapsable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "contents": {
+            "description": "子组件内容",
+            "type": "array",
+            "default": []
+        },
+        "minHeight": {
+            "description": "minHeight配置",
+            "type": "number"
+        },
+        "minWidth": {
+            "description": "minWidth配置",
+            "type": "number"
+        },
+        "position": {
+            "description": "position配置",
+            "type": "string",
+            "default": "left",
+            "enum": [
+                "left",
+                "center",
+                "right",
+                "top",
+                "bottom"
+            ]
+        },
+        "resizable": {
+            "description": "resizable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "number",
+            "default": true
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "contents"
+    ]
+}

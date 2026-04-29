@@ -1,0 +1,31 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/configuration-parameter-editor.schema.json",
+    "title": "configuration-parameter-editor",
+    "description": "配置参数编辑器组件",
+    "type": "object",
+    "properties": {
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "configuration-parameter-editor"
+        },
+        "parameterDescriptors": {
+            "description": "参数描述符列表",
+            "type": "array",
+            "default": []
+        },
+        "formContextData": {
+            "description": "表单上下文数据",
+            "type": "object",
+            "default": {}
+        },
+        "beforeOpen": {
+            "description": "打开前回调函数",
+            "type": "function",
+            "default": null
+        }
+    },
+    "required": [],
+    "ignore": []
+}

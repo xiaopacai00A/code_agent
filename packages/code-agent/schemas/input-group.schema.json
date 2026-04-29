@@ -1,0 +1,255 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/input-group.schema.json",
+    "title": "input-group",
+    "description": "输入组组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "input-group"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "formatValidation": {
+            "description": "格式验证配置",
+            "type": "object",
+            "default": {}
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": true
+        },
+        "enableLinkLabel": {
+            "description": "是否启用链接标签",
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "description": "标签",
+            "type": "string",
+            "default": ""
+        },
+        "labelWidth": {
+            "description": "标签宽度",
+            "type": "number"
+        },
+        "placeholder": {
+            "description": "占位符文本",
+            "type": "string",
+            "default": ""
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "disabled": {
+            "description": "是否禁用组件",
+            "type": "boolean",
+            "default": false
+        },
+        "required": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        },
+        "tabIndex": {
+            "description": "Tab键索引",
+            "type": "number",
+            "default": -1
+        },
+        "maxLength": {
+            "description": "最大长度",
+            "type": "number",
+            "default": ""
+        },
+        "textAlign": {
+            "description": "文本对齐方式",
+            "type": "enum",
+            "enum": [
+                "left",
+                "middle",
+                "right"
+            ],
+            "default": "left"
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "onBlur": {
+            "description": "失焦事件",
+            "type": "string",
+            "default": ""
+        },
+        "onClickLinkLabel": {
+            "description": "点击链接标签事件",
+            "type": "sting",
+            "default": ""
+        },
+        "addonDisabled": {
+            "description": "附加组件是否禁用",
+            "type": "boolean",
+            "default": false
+        },
+        "addonContent": {
+            "description": "附加组件内容",
+            "type": "string",
+            "default": ""
+        },
+        "autoHeight": {
+            "description": "是否自动高度",
+            "type": "boolean",
+            "default": false
+        },
+        "enableAddon": {
+            "description": "是否启用附加组件",
+            "type": "boolean",
+            "default": false
+        },
+        "addonType": {
+            "description": "附加组件类型",
+            "type": "string",
+            "enum": [
+                "button",
+                "static"
+            ],
+            "default": "button"
+        },
+        "enableClear": {
+            "description": "是否启用清除功能",
+            "type": "boolean",
+            "default": true
+        },
+        "enableViewPassword": {
+            "description": "是否启用查看密码",
+            "type": "boolean",
+            "default": false
+        },
+        "inputType": {
+            "description": "输入类型",
+            "type": "string",
+            "enum": [
+                "input",
+                "password",
+                "text"
+            ],
+            "default": "input"
+        },
+        "maxHeight": {
+            "description": "最大高度",
+            "type": "number",
+            "default": 500
+        },
+        "popUp": {
+            "description": "弹出框配置",
+            "type": "object",
+            "properties": {
+                "footerButtons": {
+                    "type": "array",
+                    "default": [],
+                    "description": "底部按钮"
+                },
+                "height": {
+                    "type": "number",
+                    "default": 600,
+                    "description": "高度"
+                },
+                "dataMapping": {
+                    "type": "object",
+                    "description": "数据映射"
+                },
+                "contents": {
+                    "type": "array",
+                    "default": [],
+                    "description": "子组件内容"
+                },
+                "showMaxButton": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示最大化按钮"
+                },
+                "showCloseButton": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示关闭按钮"
+                },
+                "showFooter": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示底部"
+                },
+                "title": {
+                    "type": "string",
+                    "default": "",
+                    "description": "标题"
+                },
+                "width": {
+                    "type": "number",
+                    "default": 800,
+                    "description": "宽度"
+                }
+            }
+        },
+        "groupText": {
+            "description": "分组文本",
+            "type": "string",
+            "default": ""
+        },
+        "onClickHandle": {
+            "description": "点击处理事件",
+            "type": "string",
+            "default": ""
+        },
+        "showButtonWhenDisabled": {
+            "description": "禁用时是否显示按钮",
+            "type": "boolean",
+            "default": false
+        },
+        "onClear": {
+            "description": "清除事件",
+            "type": "string",
+            "default": ""
+        },
+        "updateOn": {
+            "description": "更新时机",
+            "type": "string",
+            "default": "blur"
+        }
+    },
+    "required": [
+        "type"
+    ],
+    "ignore": [
+        "id",
+        "appearance",
+        "binding",
+        "visible"
+    ]
+}

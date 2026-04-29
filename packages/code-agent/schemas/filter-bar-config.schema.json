@@ -1,0 +1,12 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/filter-bar-config.schema.json",
+    "title": "filter-bar-config",
+    "description": "过滤栏配置",
+    "properties": {
+        "fields": {
+            "description": "fields配置",
+            "type": "array"
+        }
+    }
+}

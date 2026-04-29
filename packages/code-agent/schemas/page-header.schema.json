@@ -1,0 +1,143 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/page-header.schema.json",
+    "title": "page-header",
+    "description": "页面头部组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "page-header"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "showIcon": {
+            "description": "是否显示Icon",
+            "type": "boolean",
+            "default": true
+        },
+        "icon": {
+            "description": "icon配置",
+            "type": "string",
+            "default": "f-icon-page-title-record"
+        },
+        "iconClass": {
+            "description": "iconClass配置",
+            "type": "string",
+            "default": "f-text-orna-bill"
+        },
+        "title": {
+            "description": "标题",
+            "type": "string",
+            "default": ""
+        },
+        "subTitle": {
+            "description": "subTitle配置",
+            "type": "string",
+            "default": ""
+        },
+        "toolbar": {
+            "description": "toolbar配置",
+            "type": "object",
+            "properties": {
+                "appearance": {
+                    "description": "组件的外观样式配置",
+                    "type": "object",
+                    "properties": {
+                        "class": {
+                            "type": "string",
+                            "default": "col-6",
+                            "description": "CSS类名"
+                        }
+                    }
+                },
+                "id": {
+                    "description": "组件的唯一标识符",
+                    "type": "string"
+                },
+                "type": {
+                    "description": "组件的类型标识",
+                    "type": "string",
+                    "default": "response-toolbar"
+                },
+                "alignment": {
+                    "description": "alignment配置",
+                    "type": "string",
+                    "default": "right"
+                },
+                "buttons": {
+                    "description": "buttons配置",
+                    "type": "array",
+                    "default": []
+                }
+            }
+        },
+        "buttonClass": {
+            "description": "buttonClass配置",
+            "type": "string",
+            "default": "col-6"
+        },
+        "titleContentClass": {
+            "description": "titleContentClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "contentClass": {
+            "description": "contentClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "downContentClass": {
+            "description": "downContentClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "showPagination": {
+            "description": "是否显示Pagination",
+            "type": "boolean",
+            "default": false
+        },
+        "prePaginationDisabled": {
+            "description": "prePaginationDisabled配置",
+            "type": "boolean",
+            "default": true
+        },
+        "nextPaginationDisabled": {
+            "description": "nextPaginationDisabled配置",
+            "type": "boolean",
+            "default": false
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "buttonsVisible": {
+            "description": "buttonsVisible配置",
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "required": [
+        "id",
+        "type"
+    ]
+}

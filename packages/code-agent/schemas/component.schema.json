@@ -1,0 +1,66 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/component.schema.json",
+    "title": "component",
+    "description": "通用组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "component"
+        },
+        "componentType": {
+            "description": "组件类型",
+            "type": "string"
+        },
+        "viewModel": {
+            "description": "视图模型",
+            "type": "string"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "contents": {
+            "description": "子组件内容",
+            "type": "array",
+            "default": []
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "onInit": {
+            "description": "初始化事件",
+            "type": "string",
+            "default": ""
+        },
+        "onAfterViewInit": {
+            "description": "视图初始化后事件",
+            "type": "string",
+            "default": ""
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "contents"
+    ]
+}

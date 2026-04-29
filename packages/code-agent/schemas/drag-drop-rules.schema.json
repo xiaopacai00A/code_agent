@@ -1,0 +1,744 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/dragging-rules.schema.json",
+    "title": "Dragging Rules",
+    "description": "拖拽组件",
+    "type": "object",
+    "properties": {
+        "f-page": {
+            "description": "f-page配置",
+            "type": "object",
+            "properties": {
+                "contents": {
+                    "type": "object",
+                    "properties": {
+                        "f-page-header": {
+                            "description": "f-page-header配置",
+                            "type": "string"
+                        },
+                        "f-page-main": {
+                            "description": "f-page-main配置",
+                            "type": "object",
+                            "properties": {
+                                "contents": {
+                                    "type": "object",
+                                    "properties": {
+                                        "f-struct-like-card": {
+                                            "description": "f-struct-like-card配置",
+                                            "type": "object",
+                                            "properties": {
+                                                "contents": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "f-struct-form": {
+                                                            "description": "f-struct-form配置",
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "contents": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "f-section-form": {
+                                                                            "description": "f-section-form配置",
+                                                                            "type": "object",
+                                                                            "properties": {
+                                                                                "contents": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "f-form-layout": {
+                                                                                            "description": "f-form-layout配置",
+                                                                                            "type": "object",
+                                                                                            "properties": {
+                                                                                                "rules": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "canAccept": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "canAccept配置"
+                                                                                                        },
+                                                                                                        "fixed": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "fixed配置"
+                                                                                                        },
+                                                                                                        "hidePadding": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "hidePadding配置"
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "rules配置"
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "子组件内容"
+                                                                                },
+                                                                                "rules": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "canAccept": {
+                                                                                            "type": "boolean",
+                                                                                            "const": false,
+                                                                                            "description": "canAccept配置"
+                                                                                        },
+                                                                                        "fixed": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "fixed配置"
+                                                                                        },
+                                                                                        "hidePadding": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "hidePadding配置"
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "rules配置"
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "description": "子组件内容"
+                                                                },
+                                                                "rules": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "canAccept": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "canAccept配置"
+                                                                        },
+                                                                        "fixed": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "fixed配置"
+                                                                        },
+                                                                        "hidePadding": {
+                                                                            "type": "boolean",
+                                                                            "const": true,
+                                                                            "description": "hidePadding配置"
+                                                                        }
+                                                                    },
+                                                                    "description": "rules配置"
+                                                                }
+                                                            }
+                                                        },
+                                                        "f-struct-wrapper": {
+                                                            "description": "f-struct-wrapper配置",
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "contents": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "f-section-tabs": {
+                                                                            "description": "f-section-tabs配置",
+                                                                            "type": "object",
+                                                                            "properties": {
+                                                                                "contents": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "f-tabs-in-card": {
+                                                                                            "description": "f-tabs-in-card配置",
+                                                                                            "type": "object",
+                                                                                            "properties": {
+                                                                                                "contents": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "f-struct-data-grid-in-card": {
+                                                                                                            "description": "f-struct-data-grid-in-card配置",
+                                                                                                            "type": "object",
+                                                                                                            "properties": {
+                                                                                                                "contents": {
+                                                                                                                    "type": "object",
+                                                                                                                    "properties": {
+                                                                                                                        "f-grid-is-sub": {
+                                                                                                                            "description": "f-grid-is-sub配置",
+                                                                                                                            "type": "object",
+                                                                                                                            "properties": {
+                                                                                                                                "rules": {
+                                                                                                                                    "type": "object",
+                                                                                                                                    "properties": {
+                                                                                                                                        "canAccept": {
+                                                                                                                                            "type": "boolean",
+                                                                                                                                            "const": true,
+                                                                                                                                            "description": "canAccept配置"
+                                                                                                                                        },
+                                                                                                                                        "fixed": {
+                                                                                                                                            "type": "boolean",
+                                                                                                                                            "const": true,
+                                                                                                                                            "description": "fixed配置"
+                                                                                                                                        },
+                                                                                                                                        "hidePadding": {
+                                                                                                                                            "type": "boolean",
+                                                                                                                                            "const": false,
+                                                                                                                                            "description": "hidePadding配置"
+                                                                                                                                        }
+                                                                                                                                    },
+                                                                                                                                    "description": "rules配置"
+                                                                                                                                }
+                                                                                                                            }
+                                                                                                                        }
+                                                                                                                    },
+                                                                                                                    "description": "子组件内容"
+                                                                                                                },
+                                                                                                                "rules": {
+                                                                                                                    "type": "object",
+                                                                                                                    "properties": {
+                                                                                                                        "canAccept": {
+                                                                                                                            "type": "boolean",
+                                                                                                                            "const": false,
+                                                                                                                            "description": "canAccept配置"
+                                                                                                                        },
+                                                                                                                        "fixed": {
+                                                                                                                            "type": "boolean",
+                                                                                                                            "const": false,
+                                                                                                                            "description": "fixed配置"
+                                                                                                                        },
+                                                                                                                        "hidePadding": {
+                                                                                                                            "type": "boolean",
+                                                                                                                            "const": true,
+                                                                                                                            "description": "hidePadding配置"
+                                                                                                                        }
+                                                                                                                    },
+                                                                                                                    "description": "rules配置"
+                                                                                                                }
+                                                                                                            }
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "子组件内容"
+                                                                                                },
+                                                                                                "rules": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "canAccept": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "canAccept配置"
+                                                                                                        },
+                                                                                                        "fixed": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "fixed配置"
+                                                                                                        },
+                                                                                                        "hidePadding": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "hidePadding配置"
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "rules配置"
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "子组件内容"
+                                                                                },
+                                                                                "rules": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "canAccept": {
+                                                                                            "type": "boolean",
+                                                                                            "const": false,
+                                                                                            "description": "canAccept配置"
+                                                                                        },
+                                                                                        "fixed": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "fixed配置"
+                                                                                        },
+                                                                                        "hidePadding": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "hidePadding配置"
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "rules配置"
+                                                                                }
+                                                                            }
+                                                                        },
+                                                                        "f-section-in-main": {
+                                                                            "description": "f-section-in-main配置",
+                                                                            "type": "object",
+                                                                            "properties": {
+                                                                                "rules": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "canAccept": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "canAccept配置"
+                                                                                        },
+                                                                                        "fixed": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "fixed配置"
+                                                                                        },
+                                                                                        "hidePadding": {
+                                                                                            "type": "boolean",
+                                                                                            "const": false,
+                                                                                            "description": "hidePadding配置"
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "rules配置"
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "description": "子组件内容"
+                                                                },
+                                                                "rules": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "canAccept": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "canAccept配置"
+                                                                        },
+                                                                        "fixed": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "fixed配置"
+                                                                        },
+                                                                        "hidePadding": {
+                                                                            "type": "boolean",
+                                                                            "const": true,
+                                                                            "description": "hidePadding配置"
+                                                                        }
+                                                                    },
+                                                                    "description": "rules配置"
+                                                                }
+                                                            }
+                                                        }
+                                                    },
+                                                    "description": "子组件内容"
+                                                },
+                                                "rules": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "canAccept": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "canAccept配置"
+                                                        },
+                                                        "fixed": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "fixed配置"
+                                                        },
+                                                        "hidePadding": {
+                                                            "type": "object",
+                                                            "const": {
+                                                                "allOf": [
+                                                                    {
+                                                                        "sibling": 0,
+                                                                        "parent": {
+                                                                            "f-page-main": true
+                                                                        }
+                                                                    }
+                                                                ]
+                                                            },
+                                                            "description": "hidePadding配置"
+                                                        }
+                                                    },
+                                                    "description": "rules配置"
+                                                }
+                                            }
+                                        },
+                                        "f-struct-data-grid": {
+                                            "description": "Dragging Rules的唯一标识符",
+                                            "type": "object",
+                                            "properties": {
+                                                "rules": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "canAccept": {
+                                                            "type": "object",
+                                                            "const": true,
+                                                            "description": "canAccept配置"
+                                                        },
+                                                        "fixed": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "fixed配置"
+                                                        },
+                                                        "hidePadding": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "hidePadding配置"
+                                                        }
+                                                    },
+                                                    "description": "rules配置"
+                                                }
+                                            }
+                                        },
+                                        "f-page-main-content": {
+                                            "description": "f-page-main-content配置",
+                                            "type": "object",
+                                            "properties": {
+                                                "contents": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "f-page-content-nav": {
+                                                            "description": "f-page-content-nav配置",
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "contents": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "f-struct-data-grid-in-nav": {
+                                                                            "description": "f-struct-data-grid-in-nav配置",
+                                                                            "type": "object",
+                                                                            "properties": {
+                                                                                "contents": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "f-page-content-nav-extend": {
+                                                                                            "description": "f-page-content-nav-extend配置",
+                                                                                            "type": "object"
+                                                                                        },
+                                                                                        "f-section-in-nav": {
+                                                                                            "description": "f-section-in-nav配置",
+                                                                                            "type": "object",
+                                                                                            "properties": {
+                                                                                                "rules": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "canAccept": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "canAccept配置"
+                                                                                                        },
+                                                                                                        "fixed": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "fixed配置"
+                                                                                                        },
+                                                                                                        "hidePadding": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "hidePadding配置"
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "rules配置"
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "子组件内容"
+                                                                                },
+                                                                                "rules": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "canAccept": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "canAccept配置"
+                                                                                        },
+                                                                                        "fixed": {
+                                                                                            "type": "boolean",
+                                                                                            "const": false,
+                                                                                            "description": "fixed配置"
+                                                                                        },
+                                                                                        "hidePadding": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "hidePadding配置"
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "rules配置"
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "description": "子组件内容"
+                                                                }
+                                                            }
+                                                        },
+                                                        "f-page-content-main": {
+                                                            "description": "f-page-content-main配置",
+                                                            "type": "object",
+                                                            "properties": {}
+                                                        }
+                                                    },
+                                                    "description": "子组件内容"
+                                                }
+                                            }
+                                        },
+                                        "f-page-content": {
+                                            "description": "f-page-content配置",
+                                            "type": "object",
+                                            "properties": {
+                                                "contents": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "f-page-content-nav": {
+                                                            "description": "f-page-content-nav配置",
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "contents": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "f-list-nav": {
+                                                                            "description": "f-list-nav配置",
+                                                                            "type": "object"
+                                                                        },
+                                                                        "f-list-nav-left": {
+                                                                            "description": "f-list-nav-left配置",
+                                                                            "type": "object"
+                                                                        },
+                                                                        "f-struct-data-grid-in-nav": {
+                                                                            "description": "f-struct-data-grid-in-nav配置",
+                                                                            "type": "object",
+                                                                            "properties": {
+                                                                                "contents": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "f-section-form": {
+                                                                                            "description": "f-section-form配置",
+                                                                                            "type": "object",
+                                                                                            "properties": {
+                                                                                                "rules": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "canAccept": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "canAccept配置"
+                                                                                                        },
+                                                                                                        "fixed": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "fixed配置"
+                                                                                                        },
+                                                                                                        "hidePadding": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "hidePadding配置"
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "rules配置"
+                                                                                                }
+                                                                                            }
+                                                                                        },
+                                                                                        "f-section-grid": {
+                                                                                            "description": "Dragging Rules的唯一标识符",
+                                                                                            "type": "object",
+                                                                                            "properties": {
+                                                                                                "rules": {
+                                                                                                    "type": "object",
+                                                                                                    "properties": {
+                                                                                                        "canAccept": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": false,
+                                                                                                            "description": "canAccept配置"
+                                                                                                        },
+                                                                                                        "fixed": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "fixed配置"
+                                                                                                        },
+                                                                                                        "hidePadding": {
+                                                                                                            "type": "boolean",
+                                                                                                            "const": true,
+                                                                                                            "description": "hidePadding配置"
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "description": "rules配置"
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "子组件内容"
+                                                                                },
+                                                                                "rules": {
+                                                                                    "type": "object",
+                                                                                    "properties": {
+                                                                                        "canAccept": {
+                                                                                            "type": "boolean",
+                                                                                            "const": false,
+                                                                                            "description": "canAccept配置"
+                                                                                        },
+                                                                                        "fixed": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "fixed配置"
+                                                                                        },
+                                                                                        "hidePadding": {
+                                                                                            "type": "boolean",
+                                                                                            "const": true,
+                                                                                            "description": "hidePadding配置"
+                                                                                        }
+                                                                                    },
+                                                                                    "description": "rules配置"
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    "description": "子组件内容"
+                                                                }
+                                                            },
+                                                            "rules": {
+                                                                "type": "object",
+                                                                "properties": {
+                                                                    "canAccept": {
+                                                                        "type": "boolean",
+                                                                        "const": false,
+                                                                        "description": "canAccept配置"
+                                                                    },
+                                                                    "fixed": {
+                                                                        "type": "boolean",
+                                                                        "const": true,
+                                                                        "description": "fixed配置"
+                                                                    },
+                                                                    "hidePadding": {
+                                                                        "type": "boolean",
+                                                                        "const": true,
+                                                                        "description": "hidePadding配置"
+                                                                    }
+                                                                }
+                                                            }
+                                                        },
+                                                        "f-page-content-main": {
+                                                            "description": "f-page-content-main配置",
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "rules": {
+                                                                    "type": "object",
+                                                                    "properties": {
+                                                                        "canAccept": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "canAccept配置"
+                                                                        },
+                                                                        "fixed": {
+                                                                            "type": "boolean",
+                                                                            "const": false,
+                                                                            "description": "fixed配置"
+                                                                        },
+                                                                        "hidePadding": {
+                                                                            "type": "boolean",
+                                                                            "const": true,
+                                                                            "description": "hidePadding配置"
+                                                                        }
+                                                                    },
+                                                                    "description": "rules配置"
+                                                                }
+                                                            }
+                                                        }
+                                                    },
+                                                    "description": "子组件内容"
+                                                },
+                                                "rules": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "canAccept": {
+                                                            "type": "boolean",
+                                                            "const": false,
+                                                            "description": "canAccept配置"
+                                                        },
+                                                        "fixed": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "fixed配置"
+                                                        },
+                                                        "hidePadding": {
+                                                            "type": "boolean",
+                                                            "const": true,
+                                                            "description": "hidePadding配置"
+                                                        }
+                                                    },
+                                                    "description": "rules配置"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "description": "子组件内容"
+                                },
+                                "rules": {
+                                    "type": "object",
+                                    "properties": {
+                                        "canAccept": {
+                                            "type": "object",
+                                            "const": {
+                                                "anyOf": [
+                                                    {
+                                                        "children": 0
+                                                    },
+                                                    {
+                                                        "children": {
+                                                            "length": {
+                                                                "not": 1
+                                                            },
+                                                            "f-struct-like-card": true
+                                                        }
+                                                    },
+                                                    {
+                                                        "children": {
+                                                            "scroll-spy": false,
+                                                            "f-page-content": false,
+                                                            "f-struct-like-card": false
+                                                        }
+                                                    }
+                                                ]
+                                            },
+                                            "description": "canAccept配置"
+                                        },
+                                        "fixed": {
+                                            "type": "boolean",
+                                            "const": true,
+                                            "description": "fixed配置"
+                                        },
+                                        "hidePadding": {
+                                            "type": "boolean",
+                                            "const": true,
+                                            "description": "hidePadding配置"
+                                        }
+                                    },
+                                    "description": "rules配置"
+                                }
+                            }
+                        },
+                        "f-page-footer": {
+                            "description": "f-page-footer配置",
+                            "type": "string"
+                        }
+                    },
+                    "description": "子组件内容"
+                },
+                "rules": {
+                    "type": "object",
+                    "properties": {
+                        "canAccept": {
+                            "type": "boolean",
+                            "const": false,
+                            "description": "canAccept配置"
+                        },
+                        "fixed": {
+                            "type": "boolean",
+                            "const": true,
+                            "description": "fixed配置"
+                        },
+                        "hidePadding": {
+                            "type": "boolean",
+                            "const": true,
+                            "description": "hidePadding配置"
+                        }
+                    },
+                    "description": "rules配置"
+                }
+            }
+        },
+        "f-page-is-managelist": {
+            "description": "f-page-is-managelist配置",
+            "type": "string"
+        },
+        "f-page-card": {
+            "description": "f-page-card配置",
+            "type": "object"
+        },
+        "f-page-is-mainsubcard": {
+            "description": "f-page-is-mainsubcard配置",
+            "type": "object"
+        }
+    }
+}

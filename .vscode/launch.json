@@ -1,0 +1,147 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug code-agent to add button with Bun",
+            "type": "bun",
+            "request": "launch",
+            // The path to a JavaScript or TypeScript file to run.
+            "program": "${workspaceFolder}/packages/code-agent/src/index.ts",
+            // The arguments to pass to the program, if any.
+            "args": [
+                "run",
+                "--message=\"忽略上次上下文信息, 参考schemas目录下的button.schema.json, 在pages/demo-page.json文件中的基本信息下面添加一个蓝色按钮\""
+            ],
+            // The working directory of the program.
+            "cwd": "${workspaceFolder}/packages/code-agent",
+            // The environment variables to pass to the program.
+            "env": {},
+            // If the environment variables should not be inherited from the parent process.
+            "strictEnv": false,
+            // If the program should be run in watch mode.
+            // This is equivalent to passing `--watch` to the `bun` executable.
+            // You can also set this to "hot" to enable hot reloading using `--hot`.
+            "watchMode": false,
+            // If the debugger should stop on the first line of the program.
+            "stopOnEntry": false,
+            // If the debugger should be disabled. (for example, breakpoints will not be hit)
+            "noDebug": false,
+            // The path to the `bun` executable, defaults to your `PATH` environment variable.
+            "runtime": "bun",
+            // The arguments to pass to the `bun` executable, if any.
+            // Unlike `args`, these are passed to the executable itself, not the program.
+            "runtimeArgs": [],
+        },
+        {
+            "name": "Debug code-agent (Bun)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "bun",
+            "runtimeArgs": [
+                "--inspect-brk",
+                "${workspaceFolder}/packages/code-agent/src/index.ts",
+            ],
+            "cwd": "${workspaceFolder}/packages/code-agent",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "env": {
+                "NODE_ENV": "development",
+                "NODE_OPTIONS": "--conditions=browser"
+            },
+            "sourceMaps": true,
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ],
+            "stopOnEntry": false,
+            "smartStep": true
+        },
+        {
+            "name": "Debug code-agent (Bun - Inspect)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "bun",
+            "runtimeArgs": [
+                "--inspect",
+                "${workspaceFolder}/packages/code-agent/src/index.ts"
+            ],
+            "cwd": "${workspaceFolder}/packages/code-agent",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "env": {
+                "NODE_ENV": "development",
+                "NODE_OPTIONS": "--conditions=browser"
+            },
+            "sourceMaps": true,
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ],
+            "smartStep": true
+        },
+        {
+            "name": "Debug code-agent (Node.js + tsx)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "node",
+            "runtimeArgs": [
+                "--loader",
+                "tsx/esm",
+                "--inspect"
+            ],
+            "cwd": "${workspaceFolder}/packages/code-agent",
+            "program": "${workspaceFolder}/packages/code-agent/src/index.ts",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "env": {
+                "NODE_ENV": "development",
+                "NODE_OPTIONS": "--conditions=browser"
+            },
+            "sourceMaps": true,
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ]
+        },
+        {
+            "name": "Debug code-agent (Built)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "node",
+            "runtimeArgs": [
+                "--inspect"
+            ],
+            "cwd": "${workspaceFolder}/packages/code-agent",
+            "program": "${workspaceFolder}/packages/code-agent/dist/index.js",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "env": {
+                "NODE_ENV": "development",
+                "NODE_OPTIONS": "--conditions=browser"
+            },
+            "sourceMaps": true,
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ],
+            "outFiles": [
+                "${workspaceFolder}/packages/code-agent/dist/**/*.js"
+            ]
+        }
+    ]
+}

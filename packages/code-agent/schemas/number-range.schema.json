@@ -1,0 +1,102 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/number-range.schema.json",
+    "title": "number-range",
+    "description": "数字范围组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "number-range"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "disabled": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否禁用组件"
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": true
+        },
+        "placeholder": {
+            "description": "占位符文本",
+            "type": "string",
+            "default": ""
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "required": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        },
+        "precision": {
+            "description": "precision配置",
+            "type": "number",
+            "default": 0
+        },
+        "tabindex": {
+            "description": "Tab键索引",
+            "type": "number",
+            "default": -1
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "beginValue": {
+            "description": "beginValue配置",
+            "type": "number"
+        },
+        "endValue": {
+            "description": "endValue配置",
+            "type": "number"
+        },
+        "nullable": {
+            "description": "nullable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "min": {
+            "description": "min配置",
+            "type": "string"
+        },
+        "max": {
+            "description": "max配置",
+            "type": "string"
+        }
+    },
+    "required": [
+        "type"
+    ]
+}

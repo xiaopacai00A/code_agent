@@ -1,0 +1,58 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/section-toolbar-item.schema.json",
+    "title": "section-toolbar-item",
+    "description": "区块工具栏项组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "section-toolbar-item"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "text": {
+            "description": "按钮",
+            "type": "string",
+            "default": "按钮"
+        },
+        "icon": {
+            "description": "图标",
+            "type": "string",
+            "default": ""
+        },
+        "disabled": {
+            "description": "禁用",
+            "type": "boolean",
+            "default": false
+        },
+        "onClick": {
+            "description": "点击事件",
+            "type": "string",
+            "default": ""
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "text"
+    ]
+}

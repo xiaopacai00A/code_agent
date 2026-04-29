@@ -1,0 +1,307 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/lookup.schema.json",
+    "title": "lookup",
+    "description": "查找组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "lookup"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "binding": {
+            "description": "组件的数据绑定配置",
+            "type": "object",
+            "default": {}
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": false
+        },
+        "enableLinkLabel": {
+            "description": "是否启用链接标签",
+            "type": "boolean",
+            "default": false
+        },
+        "label": {
+            "description": "标签",
+            "type": "string",
+            "default": "帮助"
+        },
+        "lableWidth": {
+            "description": "标签宽度",
+            "type": "number"
+        },
+        "placeholder": {
+            "description": "占位符文本",
+            "type": "string",
+            "default": "请选择"
+        },
+        "readonly": {
+            "description": "是否只读",
+            "type": "boolean",
+            "default": false
+        },
+        "required": {
+            "description": "是否必填",
+            "type": "boolean",
+            "default": false
+        },
+        "tabindex": {
+            "description": "Tab键索引",
+            "type": "number",
+            "default": -1
+        },
+        "textAlign": {
+            "description": "文本对齐方式",
+            "type": "string",
+            "enum": [
+                "left",
+                "middle",
+                "right"
+            ],
+            "default": "left"
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "textField": {
+            "description": "帮助显示文本字段",
+            "type": "string",
+            "default": ""
+        },
+        "mappingFields": {
+            "description": "帮助字段映射",
+            "type": "object",
+            "default": {}
+        },
+        "uri": {
+            "type": "string",
+            "default": "",
+            "description": "uri配置"
+        },
+        "dataSource": {
+            "type": "object",
+            "default": null,
+            "description": "dataSource配置"
+        },
+        "displayType": {
+            "type": "string",
+            "default": "list",
+            "description": "displayType配置"
+        },
+        "onUpdate:dataMapping": {
+            "type": "object",
+            "default": null,
+            "description": "Update:dataMapping事件"
+        },
+        "onClear": {
+            "type": "object",
+            "default": null,
+            "description": "清除事件"
+        },
+        "context": {
+            "type": "object",
+            "default": null,
+            "description": "context配置"
+        },
+        "enableToSelect": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否启用ToSelect"
+        },
+        "idValue": {
+            "type": "string",
+            "default": "",
+            "description": "idValue配置"
+        },
+        "multiSelect": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否多选"
+        },
+        "separator": {
+            "type": "string",
+            "default": ",",
+            "description": "分隔符"
+        },
+        "fitColumns": {
+            "type": "boolean",
+            "default": true,
+            "description": "fitColumns配置"
+        },
+        "enableFavorite": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否启用Favorite"
+        },
+        "enableUserData": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否启用UserData"
+        },
+        "showSelections": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否显示Selections"
+        },
+        "treeToList": {
+            "type": "boolean",
+            "default": false,
+            "description": "treeToList配置"
+        },
+        "navTreeToList": {
+            "type": "boolean",
+            "default": false,
+            "description": "navTreeToList配置"
+        },
+        "showNavigation": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否显示Navigation"
+        },
+        "dictPicking": {
+            "type": "object",
+            "default": null,
+            "description": "dictPicking配置"
+        },
+        "dictPicked": {
+            "type": "object",
+            "default": null,
+            "description": "dictPicked配置"
+        },
+        "enableSearchBar": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否启用SearchBar"
+        },
+        "searchAnyField": {
+            "type": "boolean",
+            "default": true,
+            "description": "searchAnyField配置"
+        },
+        "dialog": {
+            "type": "object",
+            "default": null,
+            "description": "dialog配置"
+        },
+        "idField": {
+            "type": "string",
+            "default": "id",
+            "description": "idField配置"
+        },
+        "pagination": {
+            "type": "object",
+            "default": null,
+            "description": "pagination配置"
+        },
+        "allowFreeInput": {
+            "type": "boolean",
+            "default": false,
+            "description": "allowFreeInput配置"
+        },
+        "loadTreeDataType": {
+            "type": "string",
+            "default": "default",
+            "description": "loadTreeDataType配置"
+        },
+        "onlySelectLeaf": {
+            "type": "boolean",
+            "default": "default",
+            "description": "lySelectLeaf事件"
+        },
+        "enableFullTree": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否启用FullTree"
+        },
+        "beforeLoadData": {
+            "type": "object",
+            "default": null,
+            "description": "beforeLoadData配置"
+        },
+        "beforeSelectData": {
+            "type": "object",
+            "default": null,
+            "description": "beforeSelectData配置"
+        },
+        "enableCascade": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否启用Cascade"
+        },
+        "showCascadeControl": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否显示CascadeControl"
+        },
+        "cascadeItems": {
+            "type": "object",
+            "default": {
+                "both": true,
+                "up": true,
+                "down": true,
+                "disable": true
+            },
+            "description": "cascadeItems配置"
+        },
+        "cascadeStatus": {
+            "type": "string",
+            "default": "both",
+            "description": "cascadeStatus配置"
+        },
+        "expandLevel": {
+            "type": "number",
+            "default": 0,
+            "description": "expandLevel配置"
+        },
+        "enableClear": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否启用清除功能"
+        },
+        "enableTitle": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否启用Title"
+        }
+    },
+    "required": [
+        "type"
+    ],
+    "ignore": [
+        "id",
+        "appearance",
+        "binding",
+        "visible"
+    ],
+    "events": {
+        "dictPicking": "帮助前事件",
+        "dictPicked": "帮助后事件",
+        "beforeSelectData": "数据选择确认前事件",
+        "beforeLoadData": "数据加载前事件"
+    }
+}

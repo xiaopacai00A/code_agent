@@ -1,0 +1,76 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/tab-page.schema.json",
+    "title": "tab-page",
+    "description": "标签页组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "tab-page"
+        },
+        "contents": {
+            "description": "子组件内容",
+            "type": "array",
+            "default": []
+        },
+        "title": {
+            "description": "标题",
+            "type": "string",
+            "default": "标题"
+        },
+        "disabled": {
+            "description": "是否禁用组件",
+            "type": "boolean",
+            "default": false
+        },
+        "removeable": {
+            "description": "removeable配置",
+            "type": "boolean",
+            "default": false
+        },
+        "show": {
+            "description": "是否显示",
+            "type": "boolean",
+            "default": true
+        },
+        "toolbar": {
+            "description": "toolbar配置",
+            "type": "object"
+        },
+        "tabWidth": {
+            "description": "tabWidth配置",
+            "type": "number"
+        },
+        "toolbarPosition": {
+            "description": "toolbarPosition配置",
+            "type": "string",
+            "default": "inHead"
+        },
+        "customTitleClass": {
+            "description": "customTitleClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "onTabChange": {
+            "description": "TabChange事件",
+            "type": "切换标签页事件",
+            "default": ""
+        },
+        "onTabRemove": {
+            "description": "TabRemove事件",
+            "type": "string",
+            "default": "移除标签页事件"
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "contents"
+    ]
+}

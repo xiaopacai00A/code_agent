@@ -1,0 +1,828 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/data-grid.schema.json",
+    "title": "data-grid",
+    "description": "数据网格组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "data-grid"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "fit": {
+            "type": "boolean",
+            "default": false,
+            "description": "fit配置"
+        },
+        "showStripe": {
+            "type": "boolean",
+            "default": true,
+            "description": "是否显示Stripe"
+        },
+        "showBorder": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否显示Border"
+        },
+        "showSetting": {
+            "type": "boolean",
+            "default": false,
+            "description": "是否显示Setting"
+        },
+        "size": {
+            "description": "尺寸大小",
+            "type": "object",
+            "properties": {
+                "width": {
+                    "type": "number",
+                    "description": "宽度"
+                },
+                "height": {
+                    "type": "number",
+                    "description": "高度"
+                }
+            },
+            "default": null
+        },
+        "dataSource": {
+            "description": "dataSource配置",
+            "type": "string",
+            "default": ""
+        },
+        "columns": {
+            "description": "columns配置",
+            "type": "array",
+            "default": []
+        },
+        "identifyField": {
+            "description": "identifyField配置",
+            "type": "string"
+        },
+        "editable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": false
+        },
+        "disabled": {
+            "description": "是否禁用组件",
+            "type": "boolean",
+            "default": false
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "fieldEditable": {
+            "description": "是否可编辑",
+            "type": "boolean",
+            "default": false
+        },
+        "cell": {
+            "type": "object",
+            "properties": {
+                "highlightFocusingCell": {
+                    "description": "highlightFocusingCell配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "mergeCell": {
+                    "description": "mergeCell配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showEditableIcon": {
+                    "description": "是否显示EditableIcon",
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "description": "cell配置"
+        },
+        "column": {
+            "type": "object",
+            "properties": {
+                "fitColumns": {
+                    "description": "fitColumns配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "fitMode": {
+                    "description": "fitMode配置",
+                    "type": "string",
+                    "default": "average"
+                },
+                "groups": {
+                    "description": "groups配置",
+                    "type": "array",
+                    "default": []
+                },
+                "reorderColumn": {
+                    "description": "reorderColumn配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "resizeColumn": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "resizeColumn配置"
+                },
+                "resizeColumnOnDoubleClick": {
+                    "description": "resizeColumnOnDoubleClick配置",
+                    "type": "boolean",
+                    "default": true
+                }
+            },
+            "description": "column配置"
+        },
+        "command": {
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "commands": {
+                    "type": "array",
+                    "default": [],
+                    "description": "commands配置"
+                },
+                "commandColumnWidth": {
+                    "description": "commandColumnWidth配置",
+                    "type": "number",
+                    "default": 120
+                },
+                "onClickDeleteCommand": {
+                    "description": "ClickDeleteCommand事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onClickEditCommand": {
+                    "description": "ClickEditCommand事件",
+                    "type": "string",
+                    "default": ""
+                }
+            },
+            "description": "command配置"
+        },
+        "contextMenu": {
+            "description": "contextMenu配置",
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                }
+            }
+        },
+        "customizaiton": {
+            "type": "object",
+            "properties": {
+                "enableScheme": {
+                    "description": "是否启用Scheme",
+                    "type": "boolean",
+                    "default": false
+                },
+                "enableSetting": {
+                    "description": "是否启用Setting",
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "description": "customizaiton配置"
+        },
+        "edit": {
+            "type": "obejct",
+            "properties": {
+                "mode": {
+                    "description": "mode配置",
+                    "type": "string",
+                    "default": "cell",
+                    "enum": [
+                        "cell",
+                        "row",
+                        "card"
+                    ]
+                },
+                "selectOnEditing": {
+                    "description": "selectOnEditing配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "onAppendRow": {
+                    "description": "AppendRow事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onBeforeEdit": {
+                    "description": "BeforeEdit事件",
+                    "type": "string",
+                    "default": ""
+                }
+            },
+            "description": "edit配置"
+        },
+        "filter": {
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "filterStyle": {
+                    "description": "filterStyle配置",
+                    "type": "string",
+                    "default": "filter-column",
+                    "enum": [
+                        "filter-column",
+                        "filter-row"
+                    ]
+                },
+                "mode": {
+                    "description": "mode配置",
+                    "type": "string",
+                    "default": "server",
+                    "enum": [
+                        "client",
+                        "server"
+                    ]
+                },
+                "showSummary": {
+                    "description": "是否显示Summary",
+                    "type": "boolean",
+                    "default": true
+                },
+                "onFilterChange": {
+                    "description": "FilterChange事件",
+                    "type": "string",
+                    "default": ""
+                }
+            },
+            "description": "filter配置"
+        },
+        "footer": {
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "customFooterStyle": {
+                    "description": "customFooterStyle配置",
+                    "type": "object"
+                },
+                "footerDataCommand": {
+                    "description": "footerDataCommand配置",
+                    "type": "string",
+                    "default": ""
+                },
+                "footerDataFrom": {
+                    "description": "footerDataFrom配置",
+                    "type": "string",
+                    "default": "client"
+                },
+                "footerHeight": {
+                    "description": "footerHeight配置",
+                    "type": "number",
+                    "default": 29
+                },
+                "footerPosition": {
+                    "description": "footerPosition配置",
+                    "type": "string",
+                    "default": "bottom"
+                },
+                "footerTemplate": {
+                    "description": "footerTemplate配置",
+                    "type": "string",
+                    "default": ""
+                }
+            },
+            "description": "footer配置"
+        },
+        "group": {
+            "description": "group配置",
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "customGroupRow": {
+                    "description": "customGroupRow配置",
+                    "type": "object"
+                },
+                "customGroupRowStyle": {
+                    "description": "customGroupRowStyle配置",
+                    "type": "obejct"
+                },
+                "customSummaryStyle": {
+                    "description": "customSummaryStyle配置",
+                    "type": "obejct"
+                },
+                "groupColSpan": {
+                    "description": "groupColSpan配置",
+                    "type": "number",
+                    "default": 1
+                },
+                "groupFields": {
+                    "description": "groupFields配置",
+                    "type": "array",
+                    "default": []
+                },
+                "showGroupedColumn": {
+                    "description": "是否显示GroupedColumn",
+                    "type": "boolean",
+                    "default": true
+                },
+                "showGroupPanel": {
+                    "description": "是否显示GroupPanel",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showSummary": {
+                    "description": "是否显示Summary",
+                    "type": "boolean",
+                    "default": false
+                },
+                "summaryPosition": {
+                    "description": "summaryPosition配置",
+                    "type": "string",
+                    "default": "separate",
+                    "enum": [
+                        "separate",
+                        "merge-to-group"
+                    ]
+                },
+                "disableGroupOnEditing": {
+                    "description": "disableGroupOnEditing配置",
+                    "type": "boolean",
+                    "default": true
+                },
+                "expandGroupRows": {
+                    "description": "expandGroupRows配置",
+                    "type": "boolean",
+                    "default": true
+                }
+            }
+        },
+        "header": {
+            "type": "object",
+            "properties": {
+                "wrapHeadings": {
+                    "description": "wrapHeadings配置",
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "description": "header配置"
+        },
+        "pagination": {
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "disablePagination": {
+                    "description": "disablePagination配置",
+                    "type": "string",
+                    "default": ""
+                },
+                "contentTemplate": {
+                    "description": "contentTemplate配置",
+                    "type": "string",
+                    "default": ""
+                },
+                "index": {
+                    "description": "index配置",
+                    "type": "number",
+                    "default": 1
+                },
+                "mode": {
+                    "description": "mode配置",
+                    "type": "enum",
+                    "default": "server",
+                    "enum": [
+                        "server",
+                        "client"
+                    ]
+                },
+                "showGoto": {
+                    "description": "是否显示Goto",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showIndex": {
+                    "description": "是否显示Index",
+                    "type": "boolean",
+                    "default": true
+                },
+                "showLimits": {
+                    "description": "是否显示Limits",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showPageInfo": {
+                    "description": "是否显示PageInfo",
+                    "type": "boolean",
+                    "default": true
+                },
+                "size": {
+                    "description": "尺寸大小",
+                    "type": "number",
+                    "default": 20
+                },
+                "sizeLimits": {
+                    "description": "sizeLimits配置",
+                    "type": "array",
+                    "default": [
+                        10,
+                        20,
+                        30,
+                        50,
+                        100
+                    ]
+                },
+                "onPageChange": {
+                    "description": "PageChange事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onPageSizeChange": {
+                    "description": "PageSizeChange事件",
+                    "type": "string",
+                    "default": ""
+                }
+            },
+            "description": "pagination配置"
+        },
+        "row": {
+            "type": "object",
+            "properties": {
+                "customRowStyle": {
+                    "description": "customRowStyle配置",
+                    "type": "object"
+                },
+                "disable": {
+                    "description": "是否禁用组件",
+                    "type": "obejct"
+                },
+                "height": {
+                    "description": "高度",
+                    "type": "number",
+                    "default": 30
+                },
+                "showHovering": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "是否显示Hovering"
+                },
+                "wrapContent": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "wrapContent配置"
+                }
+            },
+            "description": "row配置"
+        },
+        "rowNumber": {
+            "description": "rowNumber配置",
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": true
+                },
+                "heading": {
+                    "description": "heading配置",
+                    "type": "string",
+                    "default": "序号"
+                },
+                "width": {
+                    "description": "宽度",
+                    "type": "number",
+                    "default": 36
+                },
+                "showEllipsis": {
+                    "description": "是否显示Ellipsis",
+                    "type": "boolean",
+                    "default": true
+                }
+            }
+        },
+        "onClickRow": {
+            "description": "行点击事件",
+            "type": "string",
+            "default": ""
+        },
+        "onSelectionChange": {
+            "description": "行切换事件",
+            "type": "string",
+            "default": ""
+        },
+        "onPageIndexChanged": {
+            "description": "切换页码事件",
+            "type": "string",
+            "default": ""
+        },
+        "onPageSizeChanged": {
+            "description": "分页条数变化事件",
+            "type": "string",
+            "default": ""
+        },
+        "selection": {
+            "type": "object",
+            "properties": {
+                "enableSelectRow": {
+                    "description": "允许选中行",
+                    "type": "boolean",
+                    "default": true
+                },
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": true
+                },
+                "checkOnSelect": {
+                    "description": "checkOnSelect配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "clearSelectionOnEmpty": {
+                    "description": "clearSelectionOnEmpty配置",
+                    "type": "boolean",
+                    "default": true
+                },
+                "customSelectionItem": {
+                    "description": "customSelectionItem配置",
+                    "type": "object"
+                },
+                "focusSelection": {
+                    "description": "focusSelection配置",
+                    "type": "string",
+                    "default": "current",
+                    "enum": [
+                        "current",
+                        "all"
+                    ]
+                },
+                "keepSelectingOnClick": {
+                    "description": "keepSelectingOnClick配置",
+                    "type": "boolean",
+                    "default": true
+                },
+                "keepSelectingOnPaging": {
+                    "description": "keepSelectingOnPaging配置",
+                    "type": "boolean",
+                    "default": true
+                },
+                "multiSelect": {
+                    "description": "是否多选",
+                    "type": "boolean",
+                    "default": false
+                },
+                "selectionMode": {
+                    "description": "selectionMode配置",
+                    "type": "string",
+                    "default": "default"
+                },
+                "selectOnCheck": {
+                    "description": "selectOnCheck配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "selectOnEditing": {
+                    "description": "selectOnEditing配置",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showCheckbox": {
+                    "description": "是否显示Checkbox",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showSelectAll": {
+                    "description": "是否显示SelectAll",
+                    "type": "boolean",
+                    "default": false
+                },
+                "showSelection": {
+                    "description": "是否显示Selection",
+                    "type": "boolean",
+                    "default": false
+                },
+                "onBeforeSelect": {
+                    "description": "BeforeSelect事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onBeforeUnCheck": {
+                    "description": "BeforeUnCheck事件",
+                    "type": "",
+                    "default": ""
+                },
+                "onBeforeUnSelect": {
+                    "description": "BeforeUnSelect事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onCheckAll": {
+                    "description": "CheckAll事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onChecked": {
+                    "description": "Checked事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onSelectionChange": {
+                    "description": "SelectionChange事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onUnCheckAll": {
+                    "description": "UnCheckAll事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onUnChecked": {
+                    "description": "UnChecked事件",
+                    "type": "string",
+                    "default": ""
+                },
+                "onCheckedChange": {
+                    "description": "CheckedChange事件",
+                    "type": "string"
+                }
+            },
+            "description": "selection配置"
+        },
+        "sort": {
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "fields": {
+                    "description": "fields配置",
+                    "type": "array",
+                    "default": []
+                },
+                "mode": {
+                    "description": "mode配置",
+                    "type": "string",
+                    "default": "client",
+                    "enum": [
+                        "client",
+                        "server"
+                    ]
+                },
+                "multiSort": {
+                    "description": "multiSort配置",
+                    "type": "boolean",
+                    "default": false
+                }
+            },
+            "description": "sort配置"
+        },
+        "summary": {
+            "description": "summary配置",
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                },
+                "customSummaryStyle": {
+                    "description": "customSummaryStyle配置",
+                    "type": "object"
+                },
+                "groupFields": {
+                    "description": "groupFields配置",
+                    "type": "array",
+                    "default": []
+                },
+                "mode": {
+                    "description": "mode配置",
+                    "type": "string",
+                    "default": "client",
+                    "enum": [
+                        "client",
+                        "server"
+                    ]
+                },
+                "position": {
+                    "description": "position配置",
+                    "type": "boolean",
+                    "default": "bottom",
+                    "enum": [
+                        "bottom",
+                        "top",
+                        "both"
+                    ]
+                }
+            }
+        },
+        "toolbar": {
+            "description": "toolbar配置",
+            "type": "object",
+            "properties": {
+                "enable": {
+                    "description": "是否启用",
+                    "type": "boolean",
+                    "default": false
+                }
+            }
+        },
+        "visualization": {
+            "autoHeight": {
+                "description": "",
+                "type": "boolean",
+                "default": false
+            },
+            "emptyDataHeight": {
+                "description": "",
+                "type": "number",
+                "default": 36
+            },
+            "emptyTemplate": {
+                "description": "",
+                "type": "string",
+                "default": ""
+            },
+            "maxHeight": {
+                "description": "",
+                "type": "number",
+                "default": 300
+            },
+            "scrollBarShowMode": {
+                "description": "",
+                "type": "string",
+                "default": "auto"
+            },
+            "showBorder": {
+                "description": "",
+                "type": "boolean",
+                "default": false
+            },
+            "showScrollArrow": {
+                "description": "",
+                "type": "boolean",
+                "default": false
+            },
+            "striped": {
+                "description": "",
+                "type": "boolean",
+                "default": true
+            },
+            "useBlankWhenDataIsEmpty": {
+                "description": "",
+                "type": "boolean",
+                "default": false
+            },
+            "description": "visualization配置"
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "columns"
+    ],
+    "events": {
+        "onClickRow": "行点击事件",
+        "onSelectionChange": "行切换事件",
+        "onPageIndexChanged": "切换页码事件",
+        "onPageSizeChanged": "分页条数变化事件"
+    }
+}

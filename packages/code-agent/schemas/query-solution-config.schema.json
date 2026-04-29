@@ -1,0 +1,36 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/query-solution-config.schema.json",
+    "title": "query-solution-config",
+    "description": "查询方案配置",
+    "properties": {
+        "fieldsConfig": {
+            "description": "所有字段（树结构）",
+            "type": "array"
+        },
+        "flatAllFields": {
+            "description": "所有字段（扁平化）",
+            "type": "array"
+        },
+        "designViewModel": {
+            "description": "designViewModel配置",
+            "type": "object"
+        },
+        "pageSchema": {
+            "description": "pageSchema配置",
+            "type": "object"
+        },
+        "metadataService": {
+            "description": "metadataService配置",
+            "type": "object"
+        },
+        "viewModelId": {
+            "description": "Query Solution Config的唯一标识符",
+            "type": "array"
+        },
+        "eventEditor": {
+            "description": "eventEditor配置",
+            "type": "object"
+        }
+    }
+}

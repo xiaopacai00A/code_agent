@@ -1,0 +1,150 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://farris-design.gitee.io/section.schema.json",
+    "title": "section",
+    "description": "区块组件",
+    "type": "object",
+    "properties": {
+        "id": {
+            "description": "组件的唯一标识符",
+            "type": "string"
+        },
+        "type": {
+            "description": "组件的类型标识",
+            "type": "string",
+            "default": "section"
+        },
+        "appearance": {
+            "description": "组件的外观样式配置",
+            "type": "object",
+            "properties": {
+                "class": {
+                    "type": "string",
+                    "description": "CSS类名"
+                },
+                "style": {
+                    "type": "string",
+                    "description": "内联样式"
+                }
+            },
+            "default": {}
+        },
+        "contentClass": {
+            "description": "contentClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "contents": {
+            "description": "子组件内容",
+            "type": "array",
+            "default": []
+        },
+        "enableAccordion": {
+            "description": "是否启用Accordion",
+            "type": "string",
+            "default": ""
+        },
+        "accordionMode": {
+            "description": "accordionMode配置",
+            "type": "string",
+            "default": "default"
+        },
+        "enableMaximize": {
+            "description": "是否启用Maximize",
+            "type": "boolean",
+            "default": false
+        },
+        "expanded": {
+            "description": "expanded配置",
+            "type": "boolean",
+            "default": true
+        },
+        "fill": {
+            "description": "fill配置",
+            "type": "boolean",
+            "default": false
+        },
+        "headerClass": {
+            "description": "headerClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "size": {
+            "description": "尺寸大小",
+            "type": "object",
+            "properties": {
+                "width": {
+                    "type": "number",
+                    "description": "宽度"
+                },
+                "height": {
+                    "type": "number",
+                    "description": "高度"
+                }
+            },
+            "default": null
+        },
+        "showHeader": {
+            "description": "是否显示Header",
+            "type": "string",
+            "default": true
+        },
+        "mainTitle": {
+            "description": "mainTitle配置",
+            "type": "string",
+            "default": ""
+        },
+        "subTitle": {
+            "description": "subTitle配置",
+            "type": "string",
+            "default": ""
+        },
+        "headerContentClass": {
+            "description": "headerContentClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "extendClass": {
+            "description": "extendClass配置",
+            "type": "string",
+            "default": ""
+        },
+        "visible": {
+            "description": "是否可见",
+            "type": "boolean",
+            "default": true
+        },
+        "expandStatus": {
+            "description": "expandStatus配置",
+            "type": "boolean",
+            "default": true
+        },
+        "toolbar": {
+            "description": "toolbar配置",
+            "type": "object",
+            "properties": {
+                "type": {
+                    "type": "string",
+                    "default": "section-toolbar",
+                    "description": "组件的类型标识"
+                },
+                "position": {
+                    "type": "string",
+                    "default": "inHead",
+                    "description": "position配置"
+                },
+                "buttons": {
+                    "type": "array",
+                    "default": [],
+                    "description": "buttons配置"
+                }
+            },
+            "default": null
+        }
+    },
+    "required": [
+        "id",
+        "type",
+        "contents"
+    ]
+}
